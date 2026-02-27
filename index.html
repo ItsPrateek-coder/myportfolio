@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prateek | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    /* background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); */
+    /* background: linear-gradient(135deg, #0b3d91, #1b263b); */
+    /* background: linear-gradient(135deg, #0f172a, #1e293b, #334155); */
+    /* background: linear-gradient(135deg,#0f2027,#203a43,#2c5364); */
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    padding:40px 10%;
+    text-align:center;
+}
+
+header h1{
+    font-size:3rem;
+    font-weight:800;
+    background:linear-gradient(to right,#00f5ff,#ff00ea);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+header p{
+    margin-top:10px;
+    opacity:0.8;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    padding:50px 10%;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border-radius:20px;
+    padding:25px;
+    transition:0.4s;
+    border:1px solid rgba(255,255,255,0.2);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(0,255,255,0.5);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:14px;
+    opacity:0.8;
+}
+
+.card a{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    border-radius:30px;
+    background:linear-gradient(to right,#00f5ff,#ff00ea);
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.card a:hover{
+    opacity:0.8;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    opacity:0.6;
+}
+
+/* Smooth Fade Animation */
+.card{
+    animation:fadeUp 1s ease forwards;
+    opacity:0;
+}
+
+.card:nth-child(1){animation-delay:0.2s;}
+.card:nth-child(2){animation-delay:0.4s;}
+.card:nth-child(3){animation-delay:0.6s;}
+.card:nth-child(4){animation-delay:0.8s;}
+
+@keyframes fadeUp{
+    from{
+        transform:translateY(40px);
+        opacity:0;
+    }
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Prateek The Coder</h1>
+    <p>Modern Website Developer | Creative UI Designer</p>
+</header>
+
+<section class="projects">
+
+    <div class="card">
+        <h3>Aimers Institute</h3>
+        <p>Modern educational website with premium UI and responsive layout.</p>
+        <a href="https://itsprateek-coder.github.io/aimers/" target="_blank">View Project</a>
+    </div>
+
+    <div class="card">
+        <h3>Sundari Jewellers</h3>
+        <p>Luxury jewellery website with animations and filter features.</p>
+        <a href="https://itsprateek-coder.github.io/jewellers/" target="_blank">View Project</a>
+    </div>
+
+    <div class="card">
+        <h3>Khushbhi Shoes</h3>
+        <p>Dynamic shoe shop website with product upload system.</p>
+        <a href="https://itsprateek-coder.github.io/shoes/" target="_blank">View Project</a>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Prateek The Coder | By Prateek (Coder)
+</footer>
+
+<script>
+// Keyboard Shortcut
+document.addEventListener("keydown", function(e){
+    if(e.key === "g" || e.key === "G"){
+        window.open("https://github.com/yourusername","_blank");
+    }
+});
+</script>
+
+</body>
+</html>
